@@ -1,0 +1,24 @@
+{
+    "name": "egos-sdk-nodejs",
+    "version": "1.0.0",
+    "description": "EGOS SDK for building hardware modules on Raspberry Pi with Node.js",
+    "main": "src/index.js",
+    "type": "module",
+    "scripts": {
+        "example": "node examples/basic-buttons.js"
+    },
+    "dependencies": {
+        "mqtt": "^5.0.0"
+    },
+    "optionalDependencies": {
+        "onoff": "^6.0.3"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/EGOS-Games/egos-sdk-nodejs.git"
+    },
+    "license": "MIT"
+}
